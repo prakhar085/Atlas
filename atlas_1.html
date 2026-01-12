@@ -1,0 +1,765 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #4689cc; -webkit-text-stroke: #4689cc}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #8cd3fe; -webkit-text-stroke: #8cd3fe}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #c27e65; -webkit-text-stroke: #c27e65}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #71c083; -webkit-text-stroke: #71c083}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #a7c598; -webkit-text-stroke: #a7c598}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca; min-height: 16.0px}
+    span.s1 {font-kerning: none; background-color: #171818}
+    span.s2 {font-kerning: none; color: #8cd3fe; background-color: #171818; -webkit-text-stroke: 0px #8cd3fe}
+    span.s3 {font-kerning: none; color: #6d6d6d; background-color: #171818; -webkit-text-stroke: 0px #6d6d6d}
+    span.s4 {font-kerning: none; color: #cacaca; background-color: #171818; -webkit-text-stroke: 0px #cacaca}
+    span.s5 {font-kerning: none; color: #c27e65; background-color: #171818; -webkit-text-stroke: 0px #c27e65}
+    span.s6 {font-kerning: none; color: #4689cc; background-color: #171818; -webkit-text-stroke: 0px #4689cc}
+    span.s7 {font-kerning: none; color: #b76ff7; background-color: #171818; -webkit-text-stroke: 0px #b76ff7}
+    span.s8 {font-kerning: none; color: #d4d4d4; background-color: #171818; -webkit-text-stroke: 0px #d4d4d4}
+    span.s9 {font-kerning: none; color: #71c083; background-color: #171818; -webkit-text-stroke: 0px #71c083}
+    span.s10 {font-kerning: none; color: #a7c598; background-color: #171818; -webkit-text-stroke: 0px #a7c598}
+    span.s11 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE</span><span class="s2"> html</span><span class="s1">&gt;</span></p>
+<p class="p1"><span class="s3">&lt;</span><span class="s1">html</span><span class="s4"> </span><span class="s2">lang</span><span class="s3">=</span><span class="s5">"en"</span><span class="s3">&gt;</span></p>
+<p class="p1"><span class="s3">&lt;</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p2"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s1">charset</span><span class="s3">=</span><span class="s5">"UTF-8"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">meta</span><span class="s4"> </span><span class="s2">name</span><span class="s3">=</span><span class="s1">"viewport"</span><span class="s4"> </span><span class="s2">content</span><span class="s3">=</span><span class="s1">"width=device-width, initial-scale=1.0"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">title</span><span class="s3">&gt;</span><span class="s1">Atlas: Event Driven Scan Orchestration Framework</span><span class="s3">&lt;/</span><span class="s6">title</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react@18/umd/react.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/react-dom@18/umd/react-dom.development.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/@babel/standalone/babel.min.js"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://cdn.tailwindcss.com"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">src</span><span class="s3">=</span><span class="s1">"https://unpkg.com/lucide@latest"</span><span class="s3">&gt;&lt;/</span><span class="s6">script</span><span class="s3">&gt;</span></p>
+<p class="p1"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p5"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s7">@import</span><span class="s4"> </span><span class="s5">url</span><span class="s8">(</span><span class="s1">'https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap'</span><span class="s8">);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s6">body</span><span class="s1"> </span><span class="s8">{</span><span class="s1"> </span><span class="s2">font-family:</span><span class="s1"> </span><span class="s9">'Inter'</span><span class="s8">,</span><span class="s1"> </span><span class="s5">sans-serif</span><span class="s8">;</span><span class="s1"> </span><span class="s8">}</span></p>
+<p class="p5"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">code</span><span class="s4"> </span><span class="s8">{</span><span class="s4"> </span><span class="s2">font-family:</span><span class="s4"> </span><span class="s1">'JetBrains Mono'</span><span class="s8">,</span><span class="s4"> </span><span class="s5">monospace</span><span class="s8">;</span><span class="s4"> </span><span class="s8">}</span></p>
+<p class="p1"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.hide-scrollbar::-webkit-scrollbar</span><span class="s4"> </span><span class="s8">{</span><span class="s4"> </span><span class="s2">display:</span><span class="s4"> </span><span class="s5">none</span><span class="s8">;</span><span class="s4"> </span><span class="s8">}</span></p>
+<p class="p2"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s6">.hide-scrollbar</span><span class="s4"> </span><span class="s8">{</span><span class="s4"> </span><span class="s1">-ms-overflow-style:</span><span class="s4"> </span><span class="s5">none</span><span class="s8">;</span><span class="s4"> </span><span class="s1">scrollbar-width:</span><span class="s4"> </span><span class="s5">none</span><span class="s8">;</span><span class="s4"> </span><span class="s8">}</span></p>
+<p class="p1"><span class="s4"><span class="Apple-converted-space">        </span></span><span class="s1">.diagram-container</span><span class="s4"> </span><span class="s1">img</span><span class="s8">,</span><span class="s4"> </span><span class="s1">.diagram-container</span><span class="s4"> </span><span class="s1">iframe</span><span class="s4"> </span><span class="s8">{</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">display:</span><span class="s1"> </span><span class="s5">block</span><span class="s8">;</span></p>
+<p class="p2"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s1">border-radius:</span><span class="s4"> </span><span class="s10">8px</span><span class="s8">;</span></p>
+<p class="p6"><span class="s4"><span class="Apple-converted-space">            </span></span><span class="s2">box-shadow:</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> </span><span class="s1">4px</span><span class="s4"> </span><span class="s1">6px</span><span class="s4"> </span><span class="s1">-1px</span><span class="s4"> </span><span class="s5">rgba(</span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0.1</span><span class="s5">)</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0</span><span class="s4"> </span><span class="s1">2px</span><span class="s4"> </span><span class="s1">4px</span><span class="s4"> </span><span class="s1">-1px</span><span class="s4"> </span><span class="s5">rgba(</span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0</span><span class="s8">,</span><span class="s4"> </span><span class="s1">0.06</span><span class="s5">)</span><span class="s8">;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">border:</span><span class="s1"> </span><span class="s10">1px</span><span class="s1"> </span><span class="s5">solid</span><span class="s1"> #e5e7eb</span><span class="s8">;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span></span><span class="s2">background-color:</span><span class="s1"> #f8fafc</span><span class="s8">;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span></span><span class="s8">}</span></p>
+<p class="p1"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">style</span><span class="s3">&gt;</span></p>
+<p class="p1"><span class="s3">&lt;/</span><span class="s1">head</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s3">&lt;</span><span class="s6">body</span><span class="s4"> </span><span class="s2">class</span><span class="s3">=</span><span class="s1">"bg-slate-50 text-slate-900"</span><span class="s3">&gt;</span></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">div</span><span class="s4"> </span><span class="s2">id</span><span class="s3">=</span><span class="s1">"root"</span><span class="s3">&gt;&lt;/</span><span class="s6">div</span><span class="s3">&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p3"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;</span><span class="s6">script</span><span class="s4"> </span><span class="s2">type</span><span class="s3">=</span><span class="s1">"text/babel"</span><span class="s3">&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const { useState, useEffect, useRef } = React;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const Diagram = ({ src, type, alt, caption }) =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const [error, setError] = useState(false);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>if (error) {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                 </span>return (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="my-8 p-6 bg-amber-50 border border-amber-200 rounded-lg text-center"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-amber-800 font-medium mb-2"&gt;Image not found: {src}&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;p className="text-sm text-amber-600"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>Please ensure the file &lt;strong&gt;{src}&lt;/strong&gt; is saved in the same directory as this HTML file.</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>// Handle Google Drive iframes (fallback for missing user uploads)</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>if (type === 'drive') {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>const driveSrc = `https://drive.google.com/file/d/${src}/preview`;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>return (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;figure className="my-8 diagram-container"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="w-full aspect-[4/3] md:aspect-[16/9] relative"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;iframe<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>src={driveSrc}<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>title={alt}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>width="100%"<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>height="100%"<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>allow="autoplay"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>className="absolute inset-0 w-full h-full"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&gt;&lt;/iframe&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{caption &amp;&amp; &lt;figcaption className="mt-3 text-center text-sm text-slate-500 italic"&gt;{caption}&lt;/figcaption&gt;}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/figure&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>// Handle Local Images</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;figure className="my-8 diagram-container"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;img<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>src={src}<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>alt={alt}<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>className="w-full h-auto"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>onError={() =&gt; setError(true)}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>/&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{caption &amp;&amp; &lt;figcaption className="mt-3 text-center text-sm text-slate-500 italic"&gt;{caption}&lt;/figcaption&gt;}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/figure&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const Section = ({ id, title, children }) =&gt; (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;section id={id} className="mb-12 scroll-mt-24"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h2 className="text-2xl font-bold text-slate-800 mb-4 pb-2 border-b border-slate-200 flex items-center gap-2"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;span className="w-2 h-8 bg-blue-600 rounded-sm"&gt;&lt;/span&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{title}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/h2&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="text-slate-700 leading-relaxed space-y-4"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{children}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/section&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const Subsection = ({ title, children }) =&gt; (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div className="mb-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;h3 className="text-xl font-semibold text-slate-800 mb-2"&gt;{title}&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="text-slate-700 leading-relaxed space-y-2"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{children}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const CodeBlock = ({ title, code }) =&gt; (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div className="my-4 bg-slate-900 rounded-lg overflow-hidden shadow-lg text-sm"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{title &amp;&amp; &lt;div className="px-4 py-2 bg-slate-800 text-slate-400 font-mono text-xs border-b border-slate-700"&gt;{title}&lt;/div&gt;}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;pre className="p-4 overflow-x-auto text-blue-100 font-mono leading-snug"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{code}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/pre&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const Bullet = ({ children }) =&gt; (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div className="flex items-start gap-3 ml-2 mb-2"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="mt-2 w-1.5 h-1.5 bg-blue-500 rounded-full shrink-0"&gt;&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div&gt;{children}&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const App = () =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const [activeSection, setActiveSection] = useState('intro');</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const [isSidebarOpen, setIsSidebarOpen] = useState(false);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>// Scroll spy logic</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>useEffect(() =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>const handleScroll = () =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>const sections = document.querySelectorAll('section');</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>let current = '';</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>sections.forEach(section =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>const sectionTop = section.offsetTop;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>if (window.scrollY &gt;= sectionTop - 150) {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>current = section.getAttribute('id');</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>});</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>if (current) setActiveSection(current);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>};</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>window.addEventListener('scroll', handleScroll);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>return () =&gt; window.removeEventListener('scroll', handleScroll);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>}, []);</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const navItems = [</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'intro', label: 'Introduction' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'functional', label: 'Functional Requirements' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'non-functional', label: 'Non-Functional Requirements' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'db-entities', label: 'Database Entities' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'schema', label: 'Database Schema' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'design-alt', label: 'Design Alternatives' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'hld-upload', label: 'HLD: File Upload' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'hld-orchestrator', label: 'HLD: Scan Orchestrator' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'hld-view', label: 'HLD: File View' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>{ id: 'user-service', label: 'User Service &amp; JWT' },</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>];</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>const scrollTo = (id) =&gt; {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>const el = document.getElementById(id);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>if (el) {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>el.scrollIntoView({ behavior: 'smooth' });</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>setIsSidebarOpen(false);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>return (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;div className="min-h-screen flex flex-col md:flex-row"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Mobile Header */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;div className="md:hidden bg-white border-b border-slate-200 p-4 sticky top-0 z-50 flex justify-between items-center"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;span className="font-bold text-lg text-blue-900"&gt;Atlas&lt;/span&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;button onClick={() =&gt; setIsSidebarOpen(!isSidebarOpen)} className="p-2 bg-slate-100 rounded"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>{isSidebarOpen ? 'Close' : 'Menu'}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/button&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Sidebar */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;aside className={`fixed md:sticky top-0 h-screen w-64 bg-slate-900 text-slate-300 flex-shrink-0 z-40 transition-transform duration-300 ${isSidebarOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'}`}&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="p-6 border-b border-slate-800"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h1 className="text-2xl font-bold text-white tracking-tight"&gt;Atlas&lt;/h1&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="text-xs text-slate-500 mt-1 uppercase tracking-wider"&gt;Scan Orchestration&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;nav className="p-4 overflow-y-auto h-[calc(100vh-80px)] hide-scrollbar"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;ul className="space-y-1"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>{navItems.map(item =&gt; (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;li key={item.id}&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;button<span class="Apple-converted-space"> </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>onClick={() =&gt; scrollTo(item.id)}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>className={`w-full text-left px-4 py-2 rounded-md text-sm transition-colors ${activeSection === item.id ? 'bg-blue-600 text-white font-medium' : 'hover:bg-slate-800 hover:text-white'}`}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                            </span>{item.label}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;/button&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>))}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/nav&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/aside&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>{/* Main Content */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;main className="flex-1 p-6 md:p-12 max-w-5xl mx-auto w-full"&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                        </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Introduction */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="intro" title="Abstract"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="text-lg font-light text-slate-600 mb-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>ATLAS: Event Driven Scan Orchestration framework</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>This document presents the design of an event-driven, versioned file scanning platform that supports large-scale file ingestion, hash-based deduplication, and multi-engine malware analysis.</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>Files are uploaded directly to object storage using resumable multipart uploads, deduplicated via cryptographic hashing, and scanned asynchronously using versioned scan packages composed of independently evolving engines.</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>The system optimizes cost and performance through incremental scans, engine-level result reuse, and partial result availability, while ensuring correctness via a single authoritative data store and strong isolation of scan execution environments.</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>An event-driven architecture decouples ingestion, orchestration, and execution, enabling scalable, fault-tolerant operation and low-latency result retrieval.</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Functional Requirements */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="functional" title="Functional Requirements"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="1. File Upload &amp; Ingestion"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow users to upload files via UI and APIs using direct-to-object-storage uploads.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support large, resumable uploads using multipart upload.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall compute a cryptographic hash after upload completion and deduplicate identical files to avoid duplicate storage and scanning.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="2. File Metadata &amp; Deduplication"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall maintain a single canonical record per unique file identified by its hash.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall map multiple user uploads to the same canonical file when duplicates are detected.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow retrieval of file metadata using the file hash.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="3. Scan Versions &amp; Packages"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support multiple scan versions representing bundles of scanning engines.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow creation of predefined and custom scan versions with pinned engine versions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support default scan versions based on file type.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="4. Scan Execution &amp; Orchestration"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow files to be scanned using a selected scan version.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall execute scans asynchronously and in parallel across engines.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall reuse existing engine results and perform incremental scans when possible.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="5. Engine Management"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall maintain a registry of scanning engines with explicit engine versions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow engines to be added or upgraded without impacting historical scans.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support mapping engines to scan versions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="6. Scan Results &amp; Aggregation"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall store scan results per engine and per scan version.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall aggregate engine results into a scan summary.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall expose partial scan results as engines complete.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="7. Result Retrieval &amp; APIs"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow users to retrieve file-level scan metadata and status.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow users to view scan summaries and engine-specific results.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow users to view results across multiple scan versions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="8. Rescan &amp; Retry"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow users to trigger rescans explicitly.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall retry only failed or missing engines for an existing scan version.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support rescans using newer scan versions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="9. Performance &amp; Caching"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall use a key-value store to accelerate engine reuse checks.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall use a read-optimized store to serve scan summaries with low latency.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support rebuilding cached data from authoritative storage.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="10. Security &amp; Isolation"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall authenticate and authorize users for uploads and scans.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall isolate scan execution environments for safety.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall protect stored files from unauthorized access.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Non-Functional Requirements */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="non-functional" title="Non Functional Requirements"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="1. Scalability"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall scale horizontally to handle high volumes of file uploads, scan requests, and engine executions.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support independent scaling of ingestion, orchestration, and scanning components.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="2. Performance"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall provide low-latency responses for read-heavy APIs such as file metadata and scan summaries.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support parallel execution of scan workloads to reduce end-to-end scan time.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="3. Reliability &amp; Fault Tolerance"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall tolerate failures of individual scan engines or workers without impacting overall system availability.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall ensure safe retries and recovery for in-flight scan executions after service or node failures.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="4. Consistency Model"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall maintain a single authoritative source of truth for scan data.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support eventual consistency for derived and cached data stores.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="5. Security &amp; Isolation"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall execute all scan workloads in strongly isolated environments to safely process untrusted files.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall prevent cross-scan and cross-tenant interference during scan execution.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="6. Availability"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall support high availability for file upload and result retrieval paths.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall degrade gracefully when dependent components are unavailable.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="8. Observability"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall provide visibility into scan execution progress and failure modes.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall emit metrics and logs suitable for monitoring, alerting, and debugging.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Subsection title="9. Maintainability &amp; Evolvability"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall allow new scan engines, scan versions, and policies to be introduced without disruptive changes.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;Bullet&gt;The system shall maintain clear separation of concerns to support long-term maintainability.&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/Subsection&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Database Entities */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="db-entities" title="Database Entities"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;1. users&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Represents authenticated platform users. Used for authorization, entitlement, and ownership.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;2. uploads&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Represents a single upload attempt/session. Tracks multipart upload lifecycle and status.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;3. files&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Canonical representation of a unique file. Identified by cryptographic hash. Shared across multiple uploads (deduplication).&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;4. upload_file_map&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Maps upload sessions to canonical files. Enables multiple uploads pointing to the same file.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;5. engine&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Registry of scanning engines. Versioned by (engine_id, engine_version). Immutable historical records.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;6. scan_version&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Represents a scan package / revision. Defines intent (what engines to run).&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;7. engine_to_scan_version&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Mapping table between scan versions and engines. Pins exact engine versions per scan package.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;8. scan_execution&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Represents scan intent per (file_hash + scan_version). Tracks lifecycle and state of a scan.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;9. scan_result&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Stores authoritative per-engine scan results. One row per (file_hash + scan_version + engine_id + engine_version).&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;10. scan_summary&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Aggregated scan results per scan execution. Derivable from scan_result. Stored for audit and fallback (optional if fully cached).&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-white rounded-lg border border-slate-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-slate-800"&gt;11. file_type_to_scan_version&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-slate-600 mt-1"&gt;Maps file MIME types to default scan versions. Used by policy resolution during scans.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-semibold text-slate-800 mt-8 mb-4"&gt;Key-Value / NoSQL Databases&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="mb-4 text-slate-600 italic"&gt;These entities are performance optimizations.&lt;/p&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="grid grid-cols-1 md:grid-cols-2 gap-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-amber-50 rounded-lg border border-amber-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-amber-900"&gt;12. engine_reuse_index (KV)&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-amber-800 mt-1"&gt;&lt;span className="font-semibold"&gt;Key:&lt;/span&gt; (file_hash + engine_id + engine_version)&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-amber-800"&gt;&lt;span className="font-semibold"&gt;Value:&lt;/span&gt; execution status and verdict&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-xs text-amber-700 mt-2"&gt;Used for fast reuse and delta scan planning&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 bg-amber-50 rounded-lg border border-amber-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-amber-900"&gt;13. scan_summary_cache (KV)&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-amber-800 mt-1"&gt;&lt;span className="font-semibold"&gt;Key:&lt;/span&gt; (file_hash + scan_version)&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-sm text-amber-800"&gt;&lt;span className="font-semibold"&gt;Value:&lt;/span&gt; aggregated scan summary&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="text-xs text-amber-700 mt-2"&gt;Used for low-latency UI reads&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-semibold text-slate-800 mt-8 mb-4"&gt;Object Storage (Blob Store)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="mb-2"&gt;Stores raw file content.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="p-4 bg-blue-50 rounded-lg border border-blue-200"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;h4 className="font-bold text-blue-900"&gt;14. file_objects&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="text-sm text-blue-800 mt-1"&gt;Actual file bytes stored in object storage. Referenced by files.storage_uri.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Database Schema */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="schema" title="Database Schema"&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;1. users&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`users (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>user_id <span class="Apple-converted-space">      </span>STRING PRIMARY KEY,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>email <span class="Apple-converted-space">        </span>STRING UNIQUE NOT NULL,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>role<span class="Apple-converted-space">          </span>ENUM('USER', 'ENTERPRISE', 'ADMIN'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>created_at<span class="Apple-converted-space">    </span>TIMESTAMP</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;2. uploads&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`uploads (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>upload_id <span class="Apple-converted-space">    </span>STRING PRIMARY KEY,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>user_id <span class="Apple-converted-space">      </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>status<span class="Apple-converted-space">        </span>ENUM('INIT', 'UPLOADING', 'COMPLETED', 'FAILED'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>created_at<span class="Apple-converted-space">    </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>completed_at<span class="Apple-converted-space">  </span>TIMESTAMP</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;3. files (Canonical, Deduplicated)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`files (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>file_id <span class="Apple-converted-space">      </span>STRING PRIMARY KEY,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>sha256<span class="Apple-converted-space">        </span>CHAR(64) UNIQUE NOT NULL,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>size_bytes<span class="Apple-converted-space">    </span>BIGINT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>mime_type <span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>storage_uri <span class="Apple-converted-space">  </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>first_seen_at TIMESTAMP</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;4. upload_file_map&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`upload_file_map (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>upload_id <span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>file_id <span class="Apple-converted-space">      </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (upload_id, file_id)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;5. engine (Versioned Engine Registry)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`engine (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_id <span class="Apple-converted-space">      </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_version<span class="Apple-converted-space">  </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_name <span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>OS<span class="Apple-converted-space">              </span>ENUM('LINUX', 'WINDOWS'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>analysis_type <span class="Apple-converted-space">  </span>ENUM('STATIC', 'DYNAMIC', 'METADATA'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>status<span class="Apple-converted-space">          </span>ENUM('ACTIVE', 'DEPRECATED'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>created_at<span class="Apple-converted-space">      </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (engine_id, engine_version)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;6. scan_version&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`scan_version (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">    </span>STRING PRIMARY KEY,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>tier<span class="Apple-converted-space">            </span>ENUM('FREE', 'PAID', 'CUSTOM'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>price <span class="Apple-converted-space">          </span>DECIMAL (10,2),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>description <span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>created_at<span class="Apple-converted-space">      </span>TIMESTAMP</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;7. engine_to_scan_version&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`engine_to_scan_version (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_id <span class="Apple-converted-space">      </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_version<span class="Apple-converted-space">  </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (scan_version, engine_id, engine_version)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;8. scan_execution (Scan Intent &amp; Lifecycle)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`scan_execution (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>sha256<span class="Apple-converted-space">          </span>CHAR(64),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>state <span class="Apple-converted-space">          </span>ENUM('RECEIVED', 'PLANNED', 'IN_PROGRESS', 'COMPLETED'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>started_at<span class="Apple-converted-space">      </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>completed_at<span class="Apple-converted-space">    </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (sha256, scan_version)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;9. scan_result (Authoritative Per-Engine Result)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`scan_result (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>sha256<span class="Apple-converted-space">          </span>CHAR(64),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">    </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_id <span class="Apple-converted-space">      </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>engine_version<span class="Apple-converted-space">  </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>status<span class="Apple-converted-space">          </span>ENUM('SUCCESS', 'FAULT', 'ERROR', 'TIMEOUT'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>verdict <span class="Apple-converted-space">        </span>ENUM('CLEAN', 'SUSPICIOUS', 'MALICIOUS', 'UNKNOWN'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>confidence<span class="Apple-converted-space">      </span>FLOAT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>duration_ms <span class="Apple-converted-space">    </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>completed_at<span class="Apple-converted-space">    </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (sha256, scan_version, engine_id, engine_version)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;10. scan_summary (Optional Persistent Aggregate)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`scan_summary (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>sha256<span class="Apple-converted-space">            </span>CHAR(64),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">      </span>STRING,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>total_engines <span class="Apple-converted-space">    </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>success_count <span class="Apple-converted-space">    </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>fault_count <span class="Apple-converted-space">      </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>timeout_count <span class="Apple-converted-space">    </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>error_count <span class="Apple-converted-space">      </span>INT,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>overall_verdict <span class="Apple-converted-space">  </span>ENUM('CLEAN', 'SUSPICIOUS', 'MALICIOUS', 'UNKNOWN'),</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>updated_at<span class="Apple-converted-space">        </span>TIMESTAMP,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>PRIMARY KEY (sha256, scan_version)</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                             </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;11. file_type_to_scan_version&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="SQL" code={`file_type_to_scan_version (</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>mime_type <span class="Apple-converted-space">      </span>STRING PRIMARY KEY,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>scan_version<span class="Apple-converted-space">    </span>STRING</span></p>
+<p class="p4"><span class="s1">);`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;12. engine_reuse_index (DynamoDB / KV)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="JSON" code={`Key: hash#engine_id#engine_version</span></p>
+<p class="p4"><span class="s1">Value: {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"status": "SUCCESS | FAULT | ERROR | TIMEOUT",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"verdict": "CLEAN | SUSPICIOUS | MALICIOUS | UNKNOWN",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"completed_at": "2026-01-10T13:52:30Z",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"scan_version": "4.6.7",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"ttl": 1736928000</span></p>
+<p class="p4"><span class="s1">}`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="font-bold text-slate-700 mt-6"&gt;13. scan_summary_cache (Redis / KV)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;CodeBlock title="JSON" code={`Key: hash#scan_version</span></p>
+<p class="p4"><span class="s1">Value: {</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"state": "IN_PROGRESS | COMPLETED",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"total_engines": 70,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"success": 55,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"failed": 2,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"timeout": 9,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"error": 4,</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"overall_verdict": "MALICIOUS",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"updated_at": "2026-01-10T13:55:00Z",</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span>"ttl": 1736928000</span></p>
+<p class="p4"><span class="s1">}`} /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Design Alternative */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="design-alt" title="Design Alternative considered: Bitmask-Based Scan Summary Optimization"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;To optimize read performance for scan summaries, an alternative design using bitmasking was explored.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;In this approach, the scan summary would store multiple bitmasks, for example:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;enginesAllocatedMask: engines scheduled for execution&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;enginesCompletedMask: engines that have finished execution&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;enginesSuccessfulMask: engines that returned successful results&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;enginesFailedRetryMask: engines that failed or timed out&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="mt-4"&gt;Each engine would be mapped to a fixed bit position, enabling O(1) computation of counts and status via bitwise operations.&lt;/p&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 className="font-bold mt-4"&gt;Pros&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Extremely fast reads (bitwise operations, no joins)&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Constant-time computation of engine counts and status&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Very compact representation, suitable for high-frequency UI polling&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Well-suited for a fixed and stable set of engines&lt;/Bullet&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 className="font-bold mt-4"&gt;Limitations &amp; Reason for Not Adopting&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;Engine sets are not immutable: Engines can be added, upgraded, deprecated, or removed over time.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;Bit positions for removed engines cannot be safely reused without breaking historical correctness.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;Long-term evolution would require: Multiple masks, Offset management, Migration complexity. This introduces schema rigidity and operational risk as the system evolves.&lt;/p&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h4 className="font-bold mt-4"&gt;Final Decision&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;While bitmasking offers excellent read performance, it was intentionally not adopted as the primary design due to poor evolvability and long-term maintainability.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;Instead, the system favors:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Explicit per-engine results in authoritative storage&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;Read-optimized summaries derived via CDC and caching&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;A design that prioritizes correctness, clarity, and extensibility over micro-optimizations.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Architecture Section 1: File Upload */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="hld-upload" title="1. File Upload Service"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p className="mb-4 text-sm text-slate-500 italic"&gt;For HLD I have divided the architecture into 3 sections: 1. File Upload and Hashing Service, 2. Scan Orchestrator Service, 3. File View Service&lt;/p&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;Sequence Diagram&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="FileUploadService_sequence_diagram.png" alt="File Upload Service Sequence Diagram" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;High Level Design (HLD)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="FileUploadService_HLD.png" alt="File Upload Service HLD" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-bold mt-8 mb-4"&gt;Main Use cases (High Level)&lt;/h3&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="space-y-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;1. Large File Upload with Retry&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: Uploading a large file reliably over an unstable network&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User initiates upload → System provides multipart upload URLs → User uploads file parts directly to object storage → Network interruption occurs → User retries failed parts → Upload completes successfully → File is stored durably&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                                </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;2. Multiple Users Uploading the Same File&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: Preventing duplicate storage for identical files&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User A uploads a file → Upload completes → System computes file hash → File stored as canonical record&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User B uploads an identical file → Hash comparison detects duplicate → Upload is linked to existing file without creating a new stored copy&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;3. Upload by API Client (Non-UI)&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: Supporting automated uploads&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;API client initiates upload → Receives presigned URLs → Uploads file parts programmatically → Upload completes → File stored&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-bold mt-8 mb-4"&gt;Tech Stack&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;AmazonS3 (Object Storage):&lt;/span&gt; Supports multipart upload, supports s3 notifications, durable and highly available storage for files&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;Postgres Sql (Relational DB):&lt;/span&gt; Provides strong consistency and uniqueness&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;RabbitMQ:&lt;/span&gt; Deliver individual scan jobs (commands), each job is processed once, durable.&lt;/Bullet&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="mt-4 p-4 bg-yellow-50 text-sm text-yellow-900 border-l-4 border-yellow-400"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p&gt;PS: The relational database acts as the single source of truth for scan executions and results.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="mt-2"&gt;Derived read-optimized views (e.g., scan summaries and reuse indexes) are asynchronously updated via a CDC (Change Data Capture) pipeline, avoiding dual writes while enabling low-latency access.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;p className="mt-2"&gt;In the event of cache or KV loss which is highly unlikely, all derived data can be safely rebuilt from the authoritative store.&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Architecture Section 2: Scan Orchestrator */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="hld-orchestrator" title="2. Scan Orchestrator Service"&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;Sequence Diagram&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="ScanOrchestratorService_sequence_diagram.png" alt="Scan Orchestrator Service Sequence Diagram" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;High Level Design (HLD)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="ScanOrchestratorService_HLD.png" alt="Scan Orchestrator Service HLD" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-bold mt-8 mb-4"&gt;Top Use cases for Scanning Service&lt;/h3&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="space-y-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;1. Full Scan for New File and Scan Version&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: File has never been scanned with this scan version&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;Scan Orchestrator consumes (hash + scan_version) → Engine set for scan version resolved → No reusable engine results found → Scan jobs created for all engines → Jobs dispatched to workers → Engines execute in isolated environments → Results stored → Scan summary aggregated&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;2. Incremental Scan with Engine Reuse&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: File was previously scanned and some engine results can be reused&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;Scan Orchestrator consumes (hash + scan_version) → Engines resolved → Reuse check performed per engine → Reusable engines skipped → Scan jobs created only for missing engines → Partial execution → Results merged → Scan summary updated&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;3. Retry of Failed or Timed-Out Engines&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: Scan version exists but some engines previously failed&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;Scan Orchestrator consumes (hash + scan_version) → Engine statuses evaluated → Failed and timed-out engines identified → Retry scan jobs created only for those engines → Results overwritten → Scan summary recomputed&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;4. Scan Version Upgrade (Delta Scan)&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: New or updated scan version is requested for an existing file&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;Scan Orchestrator consumes (hash + new_scan_version) → Engine set for new version resolved → Engine version reuse evaluated → Only new or upgraded engines scheduled → Delta scan executed → New scan summary generated&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-bold mt-8 mb-4"&gt;Tech Stack&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;Kafka (Event Ingestion layer &amp;&amp; creating scan plans):&lt;/span&gt; Decoupling scan intent from execution, offers high throughput, supports replay and recovery, ideal for event style, can be multiple consumers later (audits, analytics etc)&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;Dynamo DB (Key Value Store):&lt;/span&gt; Durable and strong consistency, prevents incorrect skipping of scans, scales automatically with data volume&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Bullet&gt;&lt;span className="font-bold"&gt;RabbitMQ (Job Queue):&lt;/span&gt; Command (scan jobs) for workers, durable&lt;/Bullet&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Architecture Section 3: File View */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="hld-view" title="3. File View Service"&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;High Level Design (HLD)&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="FileViewService_HLD.png" alt="File View Service HLD" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;Sequence Diagram&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="FileViewService_sequence_diagram.png" alt="File View Service Sequence Diagram" /&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-xl font-bold mt-8 mb-4"&gt;Main Use cases&lt;/h3&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;div className="space-y-6"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;1. View File with Latest Scan Results&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: User opens a file to see its current status&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User requests file view → File View Service fetches file metadata → Latest scan execution resolved → Scan summary fetched from cache → Partial or complete results returned to UI&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="mt-2 text-sm text-slate-500 font-semibold"&gt;Background:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ul className="list-disc ml-5 text-sm text-slate-500"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Reads from relational DB (metadata)&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Reads from Redis (scan summary)&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;No scans triggered&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;2. View File with New Scan Version Available&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: User opens a file when a newer scan package exists&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User opens file → File View Service detects newer scan version via policy service → Flags file as outdated → UI displays option to run updated scan&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="mt-2 text-sm text-slate-500 font-semibold"&gt;Background:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ul className="list-disc ml-5 text-sm text-slate-500"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Compares current scan version with latest policy&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;No execution until user action&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;3. Trigger Rescan from File View&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: User explicitly requests a rescan&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User clicks rescan → File View Service ensures scan intent exists → Scan request event published → Scan Orchestrator builds delta plan → Background scan execution starts&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="mt-2 text-sm text-slate-500 font-semibold"&gt;Background:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ul className="list-disc ml-5 text-sm text-slate-500"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Idempotent scan execution creation&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;No blocking on scan completion&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;div className="p-4 border rounded bg-white"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;h4 className="font-bold text-blue-900"&gt;4. Switch Between Scan Versions&lt;/h4&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="italic text-slate-600 mb-2"&gt;Use Case: User views results from different scan versions&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p&gt;User selects scan version → File View Service fetches corresponding scan summary → Engine-specific results retrieved on demand → UI updates view&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;p className="mt-2 text-sm text-slate-500 font-semibold"&gt;Background:&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;ul className="list-disc ml-5 text-sm text-slate-500"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Reads are version-scoped&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                        </span>&lt;li&gt;Supports partial results for in-progress scans&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                    </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* User Service */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;Section id="user-service" title="User Service &amp; JWT (High Level)"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;h3 className="text-lg font-bold"&gt;Sequence Diagram&lt;/h3&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;Diagram src="1dnMZZ2dQ9rofY121PHQxhJjRUqEJirb1" type="drive" alt="User Service Sequence Diagram" /&gt;</span></p>
+<p class="p7"><span class="s1"><span class="Apple-converted-space">                            </span></span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;ul className="space-y-4 list-disc ml-5 mt-4"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;li&gt;The User Service is responsible for authenticating users and determining their entitlements (e.g., free tier, paid tier, allowed scan versions).&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;li&gt;Upon successful authentication, the User Service issues a JWT containing user identity and authorization claims (user_id, tier, allowed scan versions, expiry).&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;li&gt;The JWT is sent by the client with every request to backend services, allowing stateless authorization without repeated calls to the User Service.&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                                </span>&lt;li&gt;Backend services validate the JWT signature and claims locally to authorize actions such as file upload, scan execution, and rescan requests.&lt;/li&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;/ul&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/Section&gt;</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>{/* Footer */}</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;div className="mt-20 pt-10 border-t border-slate-200 text-center text-slate-400 text-sm"&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                            </span>&lt;p&gt;End of Report - Atlas: Event Driven Scan Orchestration framework&lt;/p&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                    </span>&lt;/main&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">            </span>);</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p7"><span class="s11"></span><br></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>const root = ReactDOM.createRoot(document.getElementById('root'));</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">        </span>root.render(&lt;App /&gt;);</span></p>
+<p class="p1"><span class="s4"><span class="Apple-converted-space">    </span></span><span class="s3">&lt;/</span><span class="s1">script</span><span class="s3">&gt;</span></p>
+<p class="p1"><span class="s3">&lt;/</span><span class="s1">body</span><span class="s3">&gt;</span></p>
+<p class="p1"><span class="s3">&lt;/</span><span class="s1">html</span><span class="s3">&gt;</span></p>
+</body>
+</html>
